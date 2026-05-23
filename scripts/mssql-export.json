@@ -1,0 +1,2153 @@
+﻿{
+    "questions":  [
+                      {
+                          "max_selections":  null,
+                          "parent_question_id":  null,
+                          "section_id":  14,
+                          "id":  60,
+                          "guid":  "9B4EAE33-BF9D-4780-815F-CED3AF1E9809",
+                          "question_text":  "Do you have a physical business location",
+                          "question_type":  "radio"
+                      },
+                      {
+                          "max_selections":  null,
+                          "parent_question_id":  null,
+                          "section_id":  14,
+                          "id":  61,
+                          "guid":  "56ABDEB0-43C5-4273-9BD6-455C52539871",
+                          "question_text":  "How long have you been in business for?",
+                          "question_type":  "select"
+                      },
+                      {
+                          "max_selections":  null,
+                          "parent_question_id":  null,
+                          "section_id":  14,
+                          "id":  62,
+                          "guid":  "BAA67D7E-86E1-4B73-BC52-D61CA4EC9E07",
+                          "question_text":  "What sector do you play in?",
+                          "question_type":  "select"
+                      },
+                      {
+                          "max_selections":  null,
+                          "parent_question_id":  null,
+                          "section_id":  15,
+                          "id":  63,
+                          "guid":  "870DF61F-46A7-489B-ACF8-3837AE7CEF6D",
+                          "question_text":  "Is your business registered with CAC?",
+                          "question_type":  "radio"
+                      },
+                      {
+                          "max_selections":  null,
+                          "parent_question_id":  null,
+                          "section_id":  15,
+                          "id":  64,
+                          "guid":  "BC0A4E01-8576-4008-937C-E236F74265D6",
+                          "question_text":  "Do you have access to legal services",
+                          "question_type":  "radio"
+                      },
+                      {
+                          "max_selections":  null,
+                          "parent_question_id":  null,
+                          "section_id":  15,
+                          "id":  65,
+                          "guid":  "8E3AFC9E-4CEF-4506-B2F8-A8C774C8E502",
+                          "question_text":  "Are you involved in any law suit",
+                          "question_type":  "radio"
+                      },
+                      {
+                          "max_selections":  null,
+                          "parent_question_id":  null,
+                          "section_id":  15,
+                          "id":  66,
+                          "guid":  "137FC569-264E-4D03-B6C9-661837B92AF3",
+                          "question_text":  "Do you have any asset frozen",
+                          "question_type":  "radio"
+                      },
+                      {
+                          "max_selections":  null,
+                          "parent_question_id":  null,
+                          "section_id":  15,
+                          "id":  67,
+                          "guid":  "3F2B05DA-76D6-40A5-B9A7-00A1B9799FE5",
+                          "question_text":  "Are your contracts always properly documented and signed?",
+                          "question_type":  "radio"
+                      },
+                      {
+                          "max_selections":  null,
+                          "parent_question_id":  null,
+                          "section_id":  16,
+                          "id":  68,
+                          "guid":  "76C8744E-4528-4016-99A2-7A55AA0DA3B1",
+                          "question_text":  "Do you have a Business Bank Account?",
+                          "question_type":  "radio"
+                      },
+                      {
+                          "max_selections":  null,
+                          "parent_question_id":  null,
+                          "section_id":  16,
+                          "id":  69,
+                          "guid":  "B85D1DEC-65C2-4693-8CB1-25DD20133CC7",
+                          "question_text":  "How do you record your financial transactions?",
+                          "question_type":  "radio"
+                      },
+                      {
+                          "max_selections":  null,
+                          "parent_question_id":  null,
+                          "section_id":  16,
+                          "id":  70,
+                          "guid":  "4964DBDA-AC84-432C-A993-8A22844F045E",
+                          "question_text":  "Which of these financial account statements are up-to-date?",
+                          "question_type":  "checklist"
+                      },
+                      {
+                          "max_selections":  null,
+                          "parent_question_id":  null,
+                          "section_id":  16,
+                          "id":  71,
+                          "guid":  "FFBAE29A-CAFA-47D3-978A-DB6DE48F7E8D",
+                          "question_text":  "Has your account been audited?",
+                          "question_type":  "radio"
+                      },
+                      {
+                          "max_selections":  null,
+                          "parent_question_id":  null,
+                          "section_id":  16,
+                          "id":  72,
+                          "guid":  "3A6218A4-CDD8-4E0D-B71F-F792EE4B447C",
+                          "question_text":  "Are your tax filings up to date?",
+                          "question_type":  "radio"
+                      },
+                      {
+                          "max_selections":  null,
+                          "parent_question_id":  null,
+                          "section_id":  16,
+                          "id":  73,
+                          "guid":  "16DA6290-299A-4EDE-A8F3-B49CABDBAD71",
+                          "question_text":  "How is your business funded today?",
+                          "question_type":  "radio"
+                      },
+                      {
+                          "max_selections":  null,
+                          "parent_question_id":  null,
+                          "section_id":  16,
+                          "id":  74,
+                          "guid":  "5AA71C4F-EA9F-4CC4-8875-FC883969CABF",
+                          "question_text":  "Do you need a loan for your business",
+                          "question_type":  "leading"
+                      },
+                      {
+                          "max_selections":  null,
+                          "parent_question_id":  null,
+                          "section_id":  17,
+                          "id":  92,
+                          "guid":  "70F3D626-8E2A-4EBF-B558-3D16995CE343",
+                          "question_text":  "What is your staff strength?",
+                          "question_type":  "select"
+                      },
+                      {
+                          "max_selections":  null,
+                          "parent_question_id":  null,
+                          "section_id":  17,
+                          "id":  93,
+                          "guid":  "3D54FCD4-015E-416E-8AA6-544AF8ECFDE4",
+                          "question_text":  "Do you have a HR Department or manager?",
+                          "question_type":  "radio"
+                      },
+                      {
+                          "max_selections":  null,
+                          "parent_question_id":  null,
+                          "section_id":  17,
+                          "id":  94,
+                          "guid":  "55612D29-1A29-4B45-8848-7CCFC38FF160",
+                          "question_text":  "Do you have any form of periodic assessment of staff performance",
+                          "question_type":  "radio"
+                      },
+                      {
+                          "max_selections":  null,
+                          "parent_question_id":  null,
+                          "section_id":  17,
+                          "id":  95,
+                          "guid":  "A6B1B6A6-8201-4423-8739-66A9CFC3B6F3",
+                          "question_text":  "Which of these HR Documents do you have?",
+                          "question_type":  "checklist"
+                      },
+                      {
+                          "max_selections":  null,
+                          "parent_question_id":  null,
+                          "section_id":  17,
+                          "id":  96,
+                          "guid":  "73973DE4-C33C-4134-8C2C-A6077CE816E4",
+                          "question_text":  "Do you have a Learning and Development plan for your staff?",
+                          "question_type":  "radio"
+                      },
+                      {
+                          "max_selections":  null,
+                          "parent_question_id":  null,
+                          "section_id":  17,
+                          "id":  97,
+                          "guid":  "5C5DD494-69DA-4EE1-8103-0212C268B78C",
+                          "question_text":  "Do you have issues with recruitment?",
+                          "question_type":  "radio"
+                      },
+                      {
+                          "max_selections":  null,
+                          "parent_question_id":  null,
+                          "section_id":  18,
+                          "id":  98,
+                          "guid":  "7B314505-2BEC-4366-AE05-BC701F011A3D",
+                          "question_text":  "Which of these brand items do you have?",
+                          "question_type":  "checklist"
+                      },
+                      {
+                          "max_selections":  null,
+                          "parent_question_id":  null,
+                          "section_id":  18,
+                          "id":  99,
+                          "guid":  "20493FC2-B538-48E9-89D5-C31F19858CE4",
+                          "question_text":  "Do you have a marketing/sales plan?",
+                          "question_type":  "radio"
+                      },
+                      {
+                          "max_selections":  null,
+                          "parent_question_id":  null,
+                          "section_id":  18,
+                          "id":  100,
+                          "guid":  "C7BBCD34-DA0D-431C-8070-27130BDD1358",
+                          "question_text":  "Which of these platforms are you active on?",
+                          "question_type":  "checklist"
+                      },
+                      {
+                          "max_selections":  null,
+                          "parent_question_id":  null,
+                          "section_id":  18,
+                          "id":  101,
+                          "guid":  "171DDFD8-EDF2-46A2-847F-212106ECFCA5",
+                          "question_text":  "Do you have any registered trademark/intellectual property?",
+                          "question_type":  "radio"
+                      },
+                      {
+                          "max_selections":  null,
+                          "parent_question_id":  null,
+                          "section_id":  19,
+                          "id":  104,
+                          "guid":  "D024563C-CB70-4926-A889-BE05822211B3",
+                          "question_text":  "Do you have a business plan?",
+                          "question_type":  "radio"
+                      },
+                      {
+                          "max_selections":  null,
+                          "parent_question_id":  null,
+                          "section_id":  19,
+                          "id":  105,
+                          "guid":  "32DDB771-33E7-42F1-A34B-8021D9597042",
+                          "question_text":  "Has any feasibility study been done for your business?",
+                          "question_type":  "radio"
+                      },
+                      {
+                          "max_selections":  null,
+                          "parent_question_id":  null,
+                          "section_id":  19,
+                          "id":  106,
+                          "guid":  "7929B7B3-D0B3-40C3-AAE6-AFF5C450ED69",
+                          "question_text":  "Who do you seek business advice from before making major business decisions?",
+                          "question_type":  "checklist"
+                      },
+                      {
+                          "max_selections":  null,
+                          "parent_question_id":  null,
+                          "section_id":  19,
+                          "id":  107,
+                          "guid":  "95201F2B-71BF-42DF-87FF-37C43EBDF2E8",
+                          "question_text":  "Do you have a process flow for your business operations?",
+                          "question_type":  "radio"
+                      },
+                      {
+                          "max_selections":  5,
+                          "parent_question_id":  null,
+                          "section_id":  19,
+                          "id":  108,
+                          "guid":  "CB31601F-DDBD-439B-A0AF-01D99FEBAFEE",
+                          "question_text":  "What are your top 5 business challenges?",
+                          "question_type":  "checklist"
+                      },
+                      {
+                          "max_selections":  null,
+                          "parent_question_id":  null,
+                          "section_id":  20,
+                          "id":  129,
+                          "guid":  "7AAA2664-F661-4CEA-A8F5-4012182AFD69",
+                          "question_text":  "Do you have a website?",
+                          "question_type":  "leading"
+                      },
+                      {
+                          "max_selections":  null,
+                          "parent_question_id":  null,
+                          "section_id":  16,
+                          "id":  131,
+                          "guid":  "398BB400-80C4-4991-8FCD-964315B9FE7E",
+                          "question_text":  "Do you have your management accounts prepared?",
+                          "question_type":  "radio"
+                      },
+                      {
+                          "max_selections":  null,
+                          "parent_question_id":  null,
+                          "section_id":  14,
+                          "id":  174,
+                          "guid":  "7CA8DCEB-9D01-4568-95A7-88F9DC79BE26",
+                          "question_text":  "Where did you hear about us?",
+                          "question_type":  "select"
+                      },
+                      {
+                          "max_selections":  null,
+                          "parent_question_id":  null,
+                          "section_id":  14,
+                          "id":  175,
+                          "guid":  "48B1919C-613E-4F31-A3D2-69061EDF9E1F",
+                          "question_text":  "What state does your business operate in?",
+                          "question_type":  "text"
+                      },
+                      {
+                          "max_selections":  null,
+                          "parent_question_id":  null,
+                          "section_id":  34,
+                          "id":  176,
+                          "guid":  "0F8CE052-23FA-4D53-9AF5-23ABF16721F4",
+                          "question_text":  "Is your company registered with the CAC?",
+                          "question_type":  "radio"
+                      },
+                      {
+                          "max_selections":  null,
+                          "parent_question_id":  null,
+                          "section_id":  34,
+                          "id":  177,
+                          "guid":  "21FEBCB9-A92B-4E85-A81F-6C5AD0CFB9B3",
+                          "question_text":  "Do you have updated incorporation documents (CAC2, CAC7, MEMART)?",
+                          "question_type":  "radio"
+                      },
+                      {
+                          "max_selections":  null,
+                          "parent_question_id":  null,
+                          "section_id":  34,
+                          "id":  178,
+                          "guid":  "A3B0C7D6-F706-4BEA-9173-81C8667398E0",
+                          "question_text":  "Is your company structured as a private limited liability company?",
+                          "question_type":  "radio"
+                      },
+                      {
+                          "max_selections":  null,
+                          "parent_question_id":  null,
+                          "section_id":  34,
+                          "id":  179,
+                          "guid":  "0FA84110-4F6F-4DEB-9A0D-A6484FE16A08",
+                          "question_text":  "Is your shareholder register accurate and up to date?",
+                          "question_type":  "radio"
+                      },
+                      {
+                          "max_selections":  null,
+                          "parent_question_id":  null,
+                          "section_id":  34,
+                          "id":  180,
+                          "guid":  "2164F4C4-4DF6-4C21-B306-A5CE68EF1CB4",
+                          "question_text":  "Are there any unresolved founder disputes?",
+                          "question_type":  "radio"
+                      },
+                      {
+                          "max_selections":  null,
+                          "parent_question_id":  null,
+                          "section_id":  34,
+                          "id":  181,
+                          "guid":  "FF2AF4BD-6632-4BF9-BADE-10426FBDBA62",
+                          "question_text":  "Do you have any ongoing or potential legal disputes or litigation?",
+                          "question_type":  "radio"
+                      },
+                      {
+                          "max_selections":  null,
+                          "parent_question_id":  null,
+                          "section_id":  34,
+                          "id":  182,
+                          "guid":  "516A3E6D-E7F0-49BE-A56C-38C087885632",
+                          "question_text":  "Do you own the IP for your product or platform (e.g., trademarks, patents, source code)?",
+                          "question_type":  "radio"
+                      },
+                      {
+                          "max_selections":  null,
+                          "parent_question_id":  null,
+                          "section_id":  34,
+                          "id":  183,
+                          "guid":  "1E6DE1DD-0442-4306-A154-A960BA7786D5",
+                          "question_text":  "Do you have a binding shareholders Agreement with the existing shareholders of the company?",
+                          "question_type":  "radio"
+                      },
+                      {
+                          "max_selections":  null,
+                          "parent_question_id":  null,
+                          "section_id":  35,
+                          "id":  184,
+                          "guid":  "90A31179-10D3-43E8-88B6-B55A1D66BB7B",
+                          "question_text":  "Do you have a formal Board of Directors or Advisory Board?",
+                          "question_type":  "radio"
+                      },
+                      {
+                          "max_selections":  null,
+                          "parent_question_id":  null,
+                          "section_id":  35,
+                          "id":  185,
+                          "guid":  "AE6BDFE4-2D86-48B1-BE35-7BFDE6E63080",
+                          "question_text":  "Are responsibilities clearly defined for the founders and key team members?",
+                          "question_type":  "radio"
+                      },
+                      {
+                          "max_selections":  null,
+                          "parent_question_id":  null,
+                          "section_id":  35,
+                          "id":  186,
+                          "guid":  "B413E88E-7B36-422E-96C0-AD1DFC88F6D8",
+                          "question_text":  "Do you have written internal policies (e.g., HR, finance, IP)?",
+                          "question_type":  "radio"
+                      },
+                      {
+                          "max_selections":  null,
+                          "parent_question_id":  null,
+                          "section_id":  35,
+                          "id":  187,
+                          "guid":  "A984BFFE-BA3D-41D0-9F89-73E9DB5656BD",
+                          "question_text":  "Are your sector-specific licenses and regulatory approvals valid and up to date?",
+                          "question_type":  "radio"
+                      },
+                      {
+                          "max_selections":  null,
+                          "parent_question_id":  null,
+                          "section_id":  36,
+                          "id":  188,
+                          "guid":  "BC69724A-1C2D-4D84-BB02-C356DB6E73E8",
+                          "question_text":  "Do you maintain proper financial records and bookkeeping?",
+                          "question_type":  "radio"
+                      },
+                      {
+                          "max_selections":  null,
+                          "parent_question_id":  null,
+                          "section_id":  36,
+                          "id":  189,
+                          "guid":  "85AD2907-42BE-4B77-A3BE-99CCC7EDF197",
+                          "question_text":  "Do you have up-to-date management accounts (P\u0026L, balance sheet, cash flow)?",
+                          "question_type":  "radio"
+                      },
+                      {
+                          "max_selections":  null,
+                          "parent_question_id":  null,
+                          "section_id":  36,
+                          "id":  190,
+                          "guid":  "4CA0D2B7-1D9A-4CA5-B759-A531854D3259",
+                          "question_text":  "Have your accounts been audited or reviewed in the past 2 years?",
+                          "question_type":  "radio"
+                      },
+                      {
+                          "max_selections":  null,
+                          "parent_question_id":  null,
+                          "section_id":  36,
+                          "id":  191,
+                          "guid":  "32825B72-9D27-4CCB-BEB5-43D67C13DAC6",
+                          "question_text":  "Do you have a clear and sustainable revenue model?",
+                          "question_type":  "radio"
+                      },
+                      {
+                          "max_selections":  null,
+                          "parent_question_id":  null,
+                          "section_id":  36,
+                          "id":  192,
+                          "guid":  "F54B0FCF-CF12-4D0B-9569-08D75CAC86C8",
+                          "question_text":  "Do you have a current cap table that reflects founder and investor equity?",
+                          "question_type":  "radio"
+                      },
+                      {
+                          "max_selections":  null,
+                          "parent_question_id":  null,
+                          "section_id":  36,
+                          "id":  193,
+                          "guid":  "C493C9F0-E216-480C-B1C6-CAAD8A6787A4",
+                          "question_text":  "Are your tax filings and payments up to date?",
+                          "question_type":  "radio"
+                      },
+                      {
+                          "max_selections":  null,
+                          "parent_question_id":  null,
+                          "section_id":  37,
+                          "id":  194,
+                          "guid":  "CC94B26B-BB9F-45D9-B49D-1F1CAF6AFB47",
+                          "question_text":  "Do you have a pitch deck ready that covers your business, market, and financials?",
+                          "question_type":  "radio"
+                      },
+                      {
+                          "max_selections":  null,
+                          "parent_question_id":  null,
+                          "section_id":  37,
+                          "id":  281,
+                          "guid":  "5801EC23-6C1F-4D65-A214-3F8BC50229C2",
+                          "question_text":  "Do you have a one-pager or executive summary for investors?",
+                          "question_type":  "radio"
+                      },
+                      {
+                          "max_selections":  null,
+                          "parent_question_id":  null,
+                          "section_id":  37,
+                          "id":  282,
+                          "guid":  "2FB40C83-8F7C-4F15-AC67-C6D34EE1A17F",
+                          "question_text":  "Have you set up a data room with important legal and financial documents?",
+                          "question_type":  "radio"
+                      },
+                      {
+                          "max_selections":  null,
+                          "parent_question_id":  null,
+                          "section_id":  37,
+                          "id":  283,
+                          "guid":  "E252BD82-BEED-434B-9B09-56D80F960451",
+                          "question_text":  "Do you have a clear use-of-funds breakdown for your raise?",
+                          "question_type":  "radio"
+                      },
+                      {
+                          "max_selections":  null,
+                          "parent_question_id":  null,
+                          "section_id":  37,
+                          "id":  284,
+                          "guid":  "181BF7DD-4783-43CC-946E-E8B8A891ED73",
+                          "question_text":  "Do you know how much capital you are raising and at what valuation?",
+                          "question_type":  "radio"
+                      },
+                      {
+                          "max_selections":  null,
+                          "parent_question_id":  null,
+                          "section_id":  37,
+                          "id":  285,
+                          "guid":  "FF6C4686-0828-40E6-9E40-92641B5DFCB5",
+                          "question_text":  "Do you have draft legal documents like a term sheet or SAFE?",
+                          "question_type":  "radio"
+                      },
+                      {
+                          "max_selections":  null,
+                          "parent_question_id":  null,
+                          "section_id":  52,
+                          "id":  286,
+                          "guid":  "107D0E0E-6B2C-49C1-867E-33CE8E9B44EB",
+                          "question_text":  "Do the founders have complementary skills and relevant experience?",
+                          "question_type":  "radio"
+                      },
+                      {
+                          "max_selections":  null,
+                          "parent_question_id":  null,
+                          "section_id":  52,
+                          "id":  287,
+                          "guid":  "D7C680E7-D585-4A6B-91F8-A9C4C40451CF",
+                          "question_text":  "Are the founders fully committed to the business?",
+                          "question_type":  "radio"
+                      },
+                      {
+                          "max_selections":  null,
+                          "parent_question_id":  null,
+                          "section_id":  52,
+                          "id":  288,
+                          "guid":  "1DB7E928-1DD4-4CAE-BAAB-B07F4ED111E1",
+                          "question_text":  "Are there employment or service contracts in place for team members?",
+                          "question_type":  "radio"
+                      },
+                      {
+                          "max_selections":  null,
+                          "parent_question_id":  null,
+                          "section_id":  52,
+                          "id":  289,
+                          "guid":  "9F2329B9-A068-41E5-8B6D-000446496026",
+                          "question_text":  "Do you have or plan to set up an ESOP (Employee Stock Ownership Plan)?",
+                          "question_type":  "radio"
+                      },
+                      {
+                          "max_selections":  null,
+                          "parent_question_id":  null,
+                          "section_id":  53,
+                          "id":  290,
+                          "guid":  "ED4F5D08-6E69-4D08-ADFE-F4D230A99C77",
+                          "question_text":  "Do you have written agreements or contracts with key customers?",
+                          "question_type":  "radio"
+                      },
+                      {
+                          "max_selections":  null,
+                          "parent_question_id":  null,
+                          "section_id":  53,
+                          "id":  291,
+                          "guid":  "2503207A-B46D-4A50-A048-C28013313B0E",
+                          "question_text":  "Have you published terms of service and privacy policy (for B2C platforms)?",
+                          "question_type":  "radio"
+                      },
+                      {
+                          "max_selections":  null,
+                          "parent_question_id":  null,
+                          "section_id":  53,
+                          "id":  292,
+                          "guid":  "8589AB56-5107-4618-A530-62B3CE119A11",
+                          "question_text":  "Are your vendor or supplier contracts assignable?",
+                          "question_type":  "radio"
+                      },
+                      {
+                          "max_selections":  null,
+                          "parent_question_id":  null,
+                          "section_id":  53,
+                          "id":  293,
+                          "guid":  "FCBEC2DB-ED9B-4528-B69C-1C85AC75DEBD",
+                          "question_text":  "Are there any restrictive or exclusive contracts that might deter investors?",
+                          "question_type":  "radio"
+                      },
+                      {
+                          "max_selections":  null,
+                          "parent_question_id":  null,
+                          "section_id":  54,
+                          "id":  294,
+                          "guid":  "00FFCF83-A75B-4818-BE03-785E8FB16C02",
+                          "question_text":  "Have you obtained all required sector-specific licenses or permits?",
+                          "question_type":  "radio"
+                      },
+                      {
+                          "max_selections":  null,
+                          "parent_question_id":  null,
+                          "section_id":  54,
+                          "id":  295,
+                          "guid":  "6F28C3AE-90CB-47B6-8F20-A6C3238F5BF1",
+                          "question_text":  "Are you compliant with data protection regulations like NDPR or GDPR?",
+                          "question_type":  "radio"
+                      },
+                      {
+                          "max_selections":  null,
+                          "parent_question_id":  null,
+                          "section_id":  54,
+                          "id":  296,
+                          "guid":  "5CE776E6-3144-4082-9F9A-99AFE4126567",
+                          "question_text":  "Do you have KYC/AML policies in place (especially if you\u0027re a fintech or regulated entity)?",
+                          "question_type":  "radio"
+                      },
+                      {
+                          "max_selections":  null,
+                          "parent_question_id":  null,
+                          "section_id":  55,
+                          "id":  297,
+                          "guid":  "35A68F18-9E1C-4365-BD91-EE863C21CF75",
+                          "question_text":  "Have you considered possible exit options (acquisition, IPO, etc.)?",
+                          "question_type":  "radio"
+                      },
+                      {
+                          "max_selections":  null,
+                          "parent_question_id":  null,
+                          "section_id":  55,
+                          "id":  298,
+                          "guid":  "2BC72ED8-218D-4D71-B61E-09E41AA3BE93",
+                          "question_text":  "Do you understand what investors expect in terms of returns and timelines?",
+                          "question_type":  "radio"
+                      },
+                      {
+                          "max_selections":  null,
+                          "parent_question_id":  null,
+                          "section_id":  55,
+                          "id":  299,
+                          "guid":  "14574AC3-7469-4071-A280-966A16231D1F",
+                          "question_text":  "Are you prepared to provide periodic reports and updates to investors post-funding?",
+                          "question_type":  "radio"
+                      }
+                  ],
+    "sections":  [
+                     {
+                         "assessment_survey_id":  8,
+                         "name":  "Business Information",
+                         "id":  14,
+                         "slug":  "business_information_8\n "
+                     },
+                     {
+                         "assessment_survey_id":  8,
+                         "name":  "Legal",
+                         "id":  15,
+                         "slug":  "legal_8"
+                     },
+                     {
+                         "assessment_survey_id":  8,
+                         "name":  "Finance and Accounting",
+                         "id":  16,
+                         "slug":  "finance_and_accounting_8"
+                     },
+                     {
+                         "assessment_survey_id":  8,
+                         "name":  "Human Resources",
+                         "id":  17,
+                         "slug":  "human_resources_8"
+                     },
+                     {
+                         "assessment_survey_id":  8,
+                         "name":  "Marketing and Branding",
+                         "id":  18,
+                         "slug":  "marketing_and_branding_8"
+                     },
+                     {
+                         "assessment_survey_id":  8,
+                         "name":  "Business Advisory",
+                         "id":  19,
+                         "slug":  "business_advisory_8"
+                     },
+                     {
+                         "assessment_survey_id":  8,
+                         "name":  "Technology",
+                         "id":  20,
+                         "slug":  "technology_8"
+                     },
+                     {
+                         "assessment_survey_id":  13,
+                         "name":  "Corporate and Legal Structure",
+                         "id":  34,
+                         "slug":  "new_section_13_2025-10-06 11:08:34"
+                     },
+                     {
+                         "assessment_survey_id":  13,
+                         "name":  "Governance and Internal Controls",
+                         "id":  35,
+                         "slug":  "new_section_13_2025-10-06 17:57:31"
+                     },
+                     {
+                         "assessment_survey_id":  13,
+                         "name":  "Financial Readiness",
+                         "id":  36,
+                         "slug":  "new_section_13_2025-10-06 18:25:07"
+                     },
+                     {
+                         "assessment_survey_id":  13,
+                         "name":  "Fundraising and Investment Materials",
+                         "id":  37,
+                         "slug":  "new_section_13_2025-10-06 18:41:56"
+                     },
+                     {
+                         "assessment_survey_id":  13,
+                         "name":  "Founders and Team",
+                         "id":  52,
+                         "slug":  "new_section_13_2025-10-07 13:37:14"
+                     },
+                     {
+                         "assessment_survey_id":  13,
+                         "name":  "Customer and Commercial Contracts",
+                         "id":  53,
+                         "slug":  "new_section_13_2025-10-08 09:44:51"
+                     },
+                     {
+                         "assessment_survey_id":  13,
+                         "name":  "Regulatory and Compliance",
+                         "id":  54,
+                         "slug":  "new_section_13_2025-10-08 11:15:16"
+                     },
+                     {
+                         "assessment_survey_id":  13,
+                         "name":  "Exit Strategy and Investor Relations",
+                         "id":  55,
+                         "slug":  "new_section_13_2025-10-08 12:26:29"
+                     }
+                 ],
+    "options":  [
+                    {
+                        "score":  0,
+                        "question_id":  61,
+                        "id":  137,
+                        "option_text":  "1-3 years",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  1,
+                        "question_id":  61,
+                        "id":  138,
+                        "option_text":  "3-5 years",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  2,
+                        "question_id":  61,
+                        "id":  139,
+                        "option_text":  "5 years plus",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  0,
+                        "question_id":  62,
+                        "id":  140,
+                        "option_text":  "Agriculture",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  0,
+                        "question_id":  62,
+                        "id":  141,
+                        "option_text":  "Manufacturing",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  0,
+                        "question_id":  62,
+                        "id":  142,
+                        "option_text":  "Services",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  0,
+                        "question_id":  62,
+                        "id":  143,
+                        "option_text":  "Technology",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  0,
+                        "question_id":  62,
+                        "id":  144,
+                        "option_text":  "Retail",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  0,
+                        "question_id":  62,
+                        "id":  145,
+                        "option_text":  "Education",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  0,
+                        "question_id":  62,
+                        "id":  146,
+                        "option_text":  "Fashion",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  0,
+                        "question_id":  62,
+                        "id":  147,
+                        "option_text":  "Food Processing",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  0,
+                        "question_id":  62,
+                        "id":  148,
+                        "option_text":  "Logistics",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  0,
+                        "question_id":  62,
+                        "id":  149,
+                        "option_text":  "ICT",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  0,
+                        "question_id":  62,
+                        "id":  150,
+                        "option_text":  "Healthcare",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  5,
+                        "question_id":  63,
+                        "id":  153,
+                        "option_text":  "Yes",
+                        "triggers_followup":  true
+                    },
+                    {
+                        "score":  0,
+                        "question_id":  63,
+                        "id":  154,
+                        "option_text":  "No",
+                        "triggers_followup":  true
+                    },
+                    {
+                        "score":  1,
+                        "question_id":  64,
+                        "id":  155,
+                        "option_text":  "Yes",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  0,
+                        "question_id":  64,
+                        "id":  156,
+                        "option_text":  "No",
+                        "triggers_followup":  true
+                    },
+                    {
+                        "score":  0,
+                        "question_id":  65,
+                        "id":  157,
+                        "option_text":  "Yes",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  1,
+                        "question_id":  65,
+                        "id":  158,
+                        "option_text":  "No",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  0,
+                        "question_id":  66,
+                        "id":  159,
+                        "option_text":  "Yes",
+                        "triggers_followup":  true
+                    },
+                    {
+                        "score":  1,
+                        "question_id":  66,
+                        "id":  160,
+                        "option_text":  "No",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  1,
+                        "question_id":  67,
+                        "id":  161,
+                        "option_text":  "Yes",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  5,
+                        "question_id":  68,
+                        "id":  163,
+                        "option_text":  "Yes",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  0,
+                        "question_id":  68,
+                        "id":  164,
+                        "option_text":  "No",
+                        "triggers_followup":  true
+                    },
+                    {
+                        "score":  1,
+                        "question_id":  69,
+                        "id":  172,
+                        "option_text":  "Notebook",
+                        "triggers_followup":  true
+                    },
+                    {
+                        "score":  2,
+                        "question_id":  69,
+                        "id":  173,
+                        "option_text":  "Excel",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  5,
+                        "question_id":  69,
+                        "id":  174,
+                        "option_text":  "Accounting Software",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  0,
+                        "question_id":  69,
+                        "id":  175,
+                        "option_text":  "I do not record my financial transactions",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  2,
+                        "question_id":  70,
+                        "id":  176,
+                        "option_text":  "Balance Sheet",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  2,
+                        "question_id":  70,
+                        "id":  177,
+                        "option_text":  "Income Statement",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  2,
+                        "question_id":  70,
+                        "id":  178,
+                        "option_text":  "CashFlow Statement",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  0,
+                        "question_id":  70,
+                        "id":  179,
+                        "option_text":  "None",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  0,
+                        "question_id":  70,
+                        "id":  180,
+                        "option_text":  "All",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  8,
+                        "question_id":  71,
+                        "id":  181,
+                        "option_text":  "Yes",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  0,
+                        "question_id":  71,
+                        "id":  182,
+                        "option_text":  "No",
+                        "triggers_followup":  true
+                    },
+                    {
+                        "score":  5,
+                        "question_id":  72,
+                        "id":  183,
+                        "option_text":  "Yes",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  0,
+                        "question_id":  72,
+                        "id":  184,
+                        "option_text":  "No",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  0,
+                        "question_id":  73,
+                        "id":  185,
+                        "option_text":  "Personal Funds",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  0,
+                        "question_id":  73,
+                        "id":  186,
+                        "option_text":  "Family and Friends",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  0,
+                        "question_id":  73,
+                        "id":  187,
+                        "option_text":  "Bank Loans",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  0,
+                        "question_id":  73,
+                        "id":  188,
+                        "option_text":  "Investors",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  0,
+                        "question_id":  73,
+                        "id":  189,
+                        "option_text":  "Others",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  0,
+                        "question_id":  74,
+                        "id":  190,
+                        "option_text":  "Yes",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  1,
+                        "question_id":  74,
+                        "id":  191,
+                        "option_text":  "No",
+                        "triggers_followup":  true
+                    },
+                    {
+                        "score":  0,
+                        "question_id":  92,
+                        "id":  223,
+                        "option_text":  "0",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  1,
+                        "question_id":  92,
+                        "id":  224,
+                        "option_text":  "5-10",
+                        "triggers_followup":  true
+                    },
+                    {
+                        "score":  2,
+                        "question_id":  92,
+                        "id":  225,
+                        "option_text":  "10-20",
+                        "triggers_followup":  true
+                    },
+                    {
+                        "score":  3,
+                        "question_id":  92,
+                        "id":  226,
+                        "option_text":  "21-30",
+                        "triggers_followup":  true
+                    },
+                    {
+                        "score":  4,
+                        "question_id":  92,
+                        "id":  227,
+                        "option_text":  "31-50",
+                        "triggers_followup":  true
+                    },
+                    {
+                        "score":  5,
+                        "question_id":  92,
+                        "id":  228,
+                        "option_text":  "50+",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  1,
+                        "question_id":  93,
+                        "id":  229,
+                        "option_text":  "Yes",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  0,
+                        "question_id":  93,
+                        "id":  230,
+                        "option_text":  "No",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  2,
+                        "question_id":  94,
+                        "id":  231,
+                        "option_text":  "Yes",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  0,
+                        "question_id":  94,
+                        "id":  232,
+                        "option_text":  "No",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  1,
+                        "question_id":  95,
+                        "id":  233,
+                        "option_text":  "Job Description for each role",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  1,
+                        "question_id":  95,
+                        "id":  234,
+                        "option_text":  "Employee Handbook",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  1,
+                        "question_id":  95,
+                        "id":  235,
+                        "option_text":  "HR Policy Manual",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  1,
+                        "question_id":  95,
+                        "id":  236,
+                        "option_text":  "Performance Review Template",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  0,
+                        "question_id":  95,
+                        "id":  237,
+                        "option_text":  "All",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  0,
+                        "question_id":  95,
+                        "id":  238,
+                        "option_text":  "None",
+                        "triggers_followup":  true
+                    },
+                    {
+                        "score":  1,
+                        "question_id":  96,
+                        "id":  239,
+                        "option_text":  "Yes",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  0,
+                        "question_id":  96,
+                        "id":  240,
+                        "option_text":  "No",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  0,
+                        "question_id":  97,
+                        "id":  241,
+                        "option_text":  "Yes",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  2,
+                        "question_id":  98,
+                        "id":  243,
+                        "option_text":  "Logo",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  2,
+                        "question_id":  98,
+                        "id":  244,
+                        "option_text":  "Business Cards",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  2,
+                        "question_id":  98,
+                        "id":  245,
+                        "option_text":  "Letter Head",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  2,
+                        "question_id":  98,
+                        "id":  246,
+                        "option_text":  "Email Signature",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  0,
+                        "question_id":  98,
+                        "id":  247,
+                        "option_text":  "All",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  0,
+                        "question_id":  98,
+                        "id":  248,
+                        "option_text":  "None",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  5,
+                        "question_id":  99,
+                        "id":  249,
+                        "option_text":  "Yes",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  0,
+                        "question_id":  99,
+                        "id":  250,
+                        "option_text":  "No",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  2,
+                        "question_id":  100,
+                        "id":  251,
+                        "option_text":  "Instagram",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  2,
+                        "question_id":  100,
+                        "id":  252,
+                        "option_text":  "X (Twitter)",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  2,
+                        "question_id":  100,
+                        "id":  253,
+                        "option_text":  "Facebook",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  2,
+                        "question_id":  100,
+                        "id":  254,
+                        "option_text":  "LinkedIn",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  0,
+                        "question_id":  100,
+                        "id":  255,
+                        "option_text":  "All",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  0,
+                        "question_id":  100,
+                        "id":  256,
+                        "option_text":  "None",
+                        "triggers_followup":  true
+                    },
+                    {
+                        "score":  3,
+                        "question_id":  101,
+                        "id":  257,
+                        "option_text":  "Yes",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  0,
+                        "question_id":  101,
+                        "id":  258,
+                        "option_text":  "No",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  10,
+                        "question_id":  104,
+                        "id":  263,
+                        "option_text":  "Yes",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  0,
+                        "question_id":  104,
+                        "id":  264,
+                        "option_text":  "No",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  5,
+                        "question_id":  105,
+                        "id":  265,
+                        "option_text":  "Yes",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  0,
+                        "question_id":  105,
+                        "id":  266,
+                        "option_text":  "No",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  2,
+                        "question_id":  106,
+                        "id":  267,
+                        "option_text":  "Friends and family",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  2,
+                        "question_id":  106,
+                        "id":  268,
+                        "option_text":  "Professional Consultants",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  2,
+                        "question_id":  106,
+                        "id":  269,
+                        "option_text":  "Business Mentors",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  2,
+                        "question_id":  106,
+                        "id":  270,
+                        "option_text":  "Industry Mentors",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  0,
+                        "question_id":  106,
+                        "id":  271,
+                        "option_text":  "All",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  0,
+                        "question_id":  106,
+                        "id":  272,
+                        "option_text":  "None",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  4,
+                        "question_id":  107,
+                        "id":  273,
+                        "option_text":  "Yes",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  0,
+                        "question_id":  107,
+                        "id":  274,
+                        "option_text":  "No",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  0,
+                        "question_id":  108,
+                        "id":  286,
+                        "option_text":  "Cash flow management",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  0,
+                        "question_id":  108,
+                        "id":  287,
+                        "option_text":  "Access to funding",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  0,
+                        "question_id":  108,
+                        "id":  288,
+                        "option_text":  "Rising operational costs",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  0,
+                        "question_id":  108,
+                        "id":  289,
+                        "option_text":  "High Taxation",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  0,
+                        "question_id":  108,
+                        "id":  290,
+                        "option_text":  "Market Saturation",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  0,
+                        "question_id":  108,
+                        "id":  291,
+                        "option_text":  "Changing customer preference",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  0,
+                        "question_id":  108,
+                        "id":  292,
+                        "option_text":  "Brand visibility and awareness",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  0,
+                        "question_id":  108,
+                        "id":  293,
+                        "option_text":  "Pricing Strategy",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  0,
+                        "question_id":  108,
+                        "id":  294,
+                        "option_text":  "Talent acquisition and retention",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  0,
+                        "question_id":  108,
+                        "id":  295,
+                        "option_text":  "Scaling the business",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  0,
+                        "question_id":  108,
+                        "id":  296,
+                        "option_text":  "Supply chain distributions",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  0,
+                        "question_id":  108,
+                        "id":  297,
+                        "option_text":  "Technology adoption",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  0,
+                        "question_id":  108,
+                        "id":  298,
+                        "option_text":  "Government Regulations",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  0,
+                        "question_id":  108,
+                        "id":  299,
+                        "option_text":  "Intellectual property protection",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  0,
+                        "question_id":  108,
+                        "id":  300,
+                        "option_text":  "Licensing and permits",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  0,
+                        "question_id":  108,
+                        "id":  301,
+                        "option_text":  "Customer retention and loyalty",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  0,
+                        "question_id":  108,
+                        "id":  302,
+                        "option_text":  "Lead generation and conversion",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  0,
+                        "question_id":  108,
+                        "id":  303,
+                        "option_text":  "Negative reviews and public relations",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  0,
+                        "question_id":  108,
+                        "id":  304,
+                        "option_text":  "Data security and cyber threats",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  0,
+                        "question_id":  108,
+                        "id":  305,
+                        "option_text":  "Digital marketing effectiveness",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  1,
+                        "question_id":  60,
+                        "id":  332,
+                        "option_text":  "Yes",
+                        "triggers_followup":  true
+                    },
+                    {
+                        "score":  0,
+                        "question_id":  60,
+                        "id":  333,
+                        "option_text":  "No",
+                        "triggers_followup":  true
+                    },
+                    {
+                        "score":  0,
+                        "question_id":  67,
+                        "id":  382,
+                        "option_text":  "No",
+                        "triggers_followup":  true
+                    },
+                    {
+                        "score":  0,
+                        "question_id":  97,
+                        "id":  383,
+                        "option_text":  "No",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  5,
+                        "question_id":  129,
+                        "id":  384,
+                        "option_text":  "Yes",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  0,
+                        "question_id":  129,
+                        "id":  385,
+                        "option_text":  "No",
+                        "triggers_followup":  true
+                    },
+                    {
+                        "score":  5,
+                        "question_id":  131,
+                        "id":  388,
+                        "option_text":  "Yes",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  0,
+                        "question_id":  131,
+                        "id":  389,
+                        "option_text":  "No",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  0,
+                        "question_id":  174,
+                        "id":  536,
+                        "option_text":  "Instagram",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  0,
+                        "question_id":  174,
+                        "id":  537,
+                        "option_text":  "Women in Business",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  0,
+                        "question_id":  174,
+                        "id":  538,
+                        "option_text":  "Keystone Bank",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  0,
+                        "question_id":  174,
+                        "id":  539,
+                        "option_text":  "Union Bank",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  0,
+                        "question_id":  174,
+                        "id":  540,
+                        "option_text":  "Wema Bank",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  0,
+                        "question_id":  174,
+                        "id":  541,
+                        "option_text":  "Sterling Bank",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  0,
+                        "question_id":  174,
+                        "id":  542,
+                        "option_text":  "A friend",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  0,
+                        "question_id":  62,
+                        "id":  543,
+                        "option_text":  "New Option",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  5,
+                        "question_id":  176,
+                        "id":  545,
+                        "option_text":  "Yes",
+                        "triggers_followup":  true
+                    },
+                    {
+                        "score":  0,
+                        "question_id":  176,
+                        "id":  546,
+                        "option_text":  "No",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  5,
+                        "question_id":  177,
+                        "id":  547,
+                        "option_text":  "Yes",
+                        "triggers_followup":  true
+                    },
+                    {
+                        "score":  0,
+                        "question_id":  177,
+                        "id":  548,
+                        "option_text":  "No",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  2,
+                        "question_id":  178,
+                        "id":  549,
+                        "option_text":  "Yes",
+                        "triggers_followup":  true
+                    },
+                    {
+                        "score":  0,
+                        "question_id":  178,
+                        "id":  550,
+                        "option_text":  "No",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  3,
+                        "question_id":  179,
+                        "id":  551,
+                        "option_text":  "Yes",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  0,
+                        "question_id":  179,
+                        "id":  552,
+                        "option_text":  "No",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  0,
+                        "question_id":  180,
+                        "id":  553,
+                        "option_text":  "Yes",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  5,
+                        "question_id":  180,
+                        "id":  554,
+                        "option_text":  "No",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  0,
+                        "question_id":  181,
+                        "id":  555,
+                        "option_text":  "Yes",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  5,
+                        "question_id":  181,
+                        "id":  556,
+                        "option_text":  "No",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  2,
+                        "question_id":  182,
+                        "id":  557,
+                        "option_text":  "Yes",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  0,
+                        "question_id":  182,
+                        "id":  558,
+                        "option_text":  "No",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  2,
+                        "question_id":  183,
+                        "id":  559,
+                        "option_text":  "Yes",
+                        "triggers_followup":  true
+                    },
+                    {
+                        "score":  0,
+                        "question_id":  183,
+                        "id":  560,
+                        "option_text":  "No",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  2,
+                        "question_id":  184,
+                        "id":  561,
+                        "option_text":  "Yes",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  2,
+                        "question_id":  184,
+                        "id":  562,
+                        "option_text":  "No",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  2,
+                        "question_id":  185,
+                        "id":  563,
+                        "option_text":  "Yes",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  0,
+                        "question_id":  185,
+                        "id":  564,
+                        "option_text":  "No",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  2,
+                        "question_id":  186,
+                        "id":  565,
+                        "option_text":  "Yes",
+                        "triggers_followup":  true
+                    },
+                    {
+                        "score":  0,
+                        "question_id":  186,
+                        "id":  566,
+                        "option_text":  "No",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  5,
+                        "question_id":  187,
+                        "id":  567,
+                        "option_text":  "Yes",
+                        "triggers_followup":  true
+                    },
+                    {
+                        "score":  0,
+                        "question_id":  187,
+                        "id":  568,
+                        "option_text":  "No",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  2,
+                        "question_id":  188,
+                        "id":  569,
+                        "option_text":  "Yes",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  0,
+                        "question_id":  188,
+                        "id":  570,
+                        "option_text":  "No",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  2,
+                        "question_id":  189,
+                        "id":  571,
+                        "option_text":  "Yes",
+                        "triggers_followup":  true
+                    },
+                    {
+                        "score":  0,
+                        "question_id":  189,
+                        "id":  572,
+                        "option_text":  "No",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  2,
+                        "question_id":  190,
+                        "id":  573,
+                        "option_text":  "Yes",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  0,
+                        "question_id":  190,
+                        "id":  574,
+                        "option_text":  "No",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  0,
+                        "question_id":  191,
+                        "id":  575,
+                        "option_text":  "Yes",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  0,
+                        "question_id":  191,
+                        "id":  576,
+                        "option_text":  "No",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  0,
+                        "question_id":  192,
+                        "id":  577,
+                        "option_text":  "Yes",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  0,
+                        "question_id":  192,
+                        "id":  578,
+                        "option_text":  "No",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  0,
+                        "question_id":  193,
+                        "id":  579,
+                        "option_text":  "Yes",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  0,
+                        "question_id":  193,
+                        "id":  580,
+                        "option_text":  "No",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  5,
+                        "question_id":  194,
+                        "id":  581,
+                        "option_text":  "Yes",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  0,
+                        "question_id":  194,
+                        "id":  582,
+                        "option_text":  "No",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  2,
+                        "question_id":  281,
+                        "id":  879,
+                        "option_text":  "Yes",
+                        "triggers_followup":  true
+                    },
+                    {
+                        "score":  0,
+                        "question_id":  281,
+                        "id":  880,
+                        "option_text":  "No",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  2,
+                        "question_id":  282,
+                        "id":  881,
+                        "option_text":  "Yes",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  0,
+                        "question_id":  282,
+                        "id":  882,
+                        "option_text":  "No",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  5,
+                        "question_id":  283,
+                        "id":  883,
+                        "option_text":  "Yes",
+                        "triggers_followup":  true
+                    },
+                    {
+                        "score":  0,
+                        "question_id":  283,
+                        "id":  884,
+                        "option_text":  "No",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  2,
+                        "question_id":  284,
+                        "id":  885,
+                        "option_text":  "Yes",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  0,
+                        "question_id":  284,
+                        "id":  886,
+                        "option_text":  "No",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  2,
+                        "question_id":  285,
+                        "id":  887,
+                        "option_text":  "Yes",
+                        "triggers_followup":  true
+                    },
+                    {
+                        "score":  0,
+                        "question_id":  285,
+                        "id":  888,
+                        "option_text":  "No",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  2,
+                        "question_id":  288,
+                        "id":  893,
+                        "option_text":  "Yes",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  0,
+                        "question_id":  288,
+                        "id":  894,
+                        "option_text":  "No",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  2,
+                        "question_id":  289,
+                        "id":  895,
+                        "option_text":  "Yes",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  0,
+                        "question_id":  289,
+                        "id":  896,
+                        "option_text":  "No",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  5,
+                        "question_id":  290,
+                        "id":  897,
+                        "option_text":  "Yes",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  0,
+                        "question_id":  290,
+                        "id":  898,
+                        "option_text":  "No",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  5,
+                        "question_id":  291,
+                        "id":  899,
+                        "option_text":  "Yes",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  0,
+                        "question_id":  291,
+                        "id":  900,
+                        "option_text":  "No",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  2,
+                        "question_id":  292,
+                        "id":  901,
+                        "option_text":  "Yes",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  0,
+                        "question_id":  292,
+                        "id":  902,
+                        "option_text":  "No",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  0,
+                        "question_id":  293,
+                        "id":  903,
+                        "option_text":  "Yes",
+                        "triggers_followup":  true
+                    },
+                    {
+                        "score":  5,
+                        "question_id":  293,
+                        "id":  904,
+                        "option_text":  "No",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  5,
+                        "question_id":  294,
+                        "id":  905,
+                        "option_text":  "Yes",
+                        "triggers_followup":  true
+                    },
+                    {
+                        "score":  0,
+                        "question_id":  294,
+                        "id":  906,
+                        "option_text":  "No",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  2,
+                        "question_id":  295,
+                        "id":  907,
+                        "option_text":  "Yes",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  0,
+                        "question_id":  295,
+                        "id":  908,
+                        "option_text":  "No",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  2,
+                        "question_id":  296,
+                        "id":  909,
+                        "option_text":  "Yes",
+                        "triggers_followup":  true
+                    },
+                    {
+                        "score":  0,
+                        "question_id":  296,
+                        "id":  910,
+                        "option_text":  "No",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  2,
+                        "question_id":  297,
+                        "id":  911,
+                        "option_text":  "Yes",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  0,
+                        "question_id":  297,
+                        "id":  912,
+                        "option_text":  "No",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  2,
+                        "question_id":  298,
+                        "id":  913,
+                        "option_text":  "Yes",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  0,
+                        "question_id":  298,
+                        "id":  914,
+                        "option_text":  "No",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  2,
+                        "question_id":  299,
+                        "id":  915,
+                        "option_text":  "Yes",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  0,
+                        "question_id":  299,
+                        "id":  916,
+                        "option_text":  "No",
+                        "triggers_followup":  false
+                    },
+                    {
+                        "score":  0,
+                        "question_id":  108,
+                        "id":  1965,
+                        "option_text":  "Office rent financing",
+                        "triggers_followup":  false
+                    }
+                ]
+}
